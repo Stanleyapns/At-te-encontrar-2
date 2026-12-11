@@ -1,0 +1,15 @@
+ATÉ TE ENCONTRAR — reconstrução 2D / edição de desenvolvimento 01
+
+PUBLICAÇÃO
+Extraia o ZIP. Envie os cinco arquivos do jogo juntos para a pasta presentes/dia05 do repositório GitHub Pages. Não substitua o calendário. Abra .../presentes/dia05/index.html. Não publique no endereço definitivo da surpresa: o menu permite ver o final antes de jogar.
+
+CONTROLES
+PC: WASD (minúsculas) ou setas; Shift para correr, E para interagir, J para diário, Esc para pausa.
+Celular: direcional, CORRER e AÇÃO. Jogue na horizontal. A tela cheia do Safari pode não estar disponível; use Compartilhar > Adicionar à Tela de Início, e abra pelo ícone. Áudio começa após iniciar ou continuar a história.
+Diário: reúne pistas recolhidas e objetos. Procure as anotações claras e os mecanismos quadrados. A saída é aberta após os três enigmas de cada região. Esconderijos são pequenos arbustos escuros; fique imóvel perto deles. Em caso de captura, você volta ao início da região mantendo os enigmas resolvidos e pistas recolhidas. O salvamento usa localStorage.
+
+CONTEÚDO DESTA VERSÃO
+Prólogo de 13 segundos, sete regiões (mapas com trajetos distintos, mas estrutura de objetivos semelhante), 21 enigmas (códigos, dedução, sequências e tabuleiros), monstros que procuram caminhos pelo mapa, corrida, fôlego e final de 46 segundos desenhado pelo Canvas. Áudio ambiente e trilha sintetizados por Web Audio. Arte e animações geométricas em pixel art originais, ainda provisórias. Não usa WebGL, dependências externas ou arquivos de OMORI.
+
+VERIFICAÇÃO E LIMITAÇÕES
+Sintaxe JS verificada. Chromium: interface, movimento por teclado e toque simulado, acesso às 21 pistas/mecanismos, resolução dos 21 enigmas, conectividade dos mapas, recuperação de captura e retomada com localStorage simulado, acesso ao final. Testes usaram HTML montado em memória e posições de teste para chegar aos objetos; não equivalem a jogar naturalmente por toda a campanha. A captura foi provocada para verificar o reinício. Não foi testado em Safari real, hospedagem publicada ou audição em aparelho físico. A duração total não foi medida, portanto a meta de 60–90 minutos não está comprovada. Arte, interiores, variedade de mecânicas e complexidade de terror ainda não atingem a referência pretendida. Os GIFs são quadros reais do Canvas, em 12 FPS aproximadamente, sem som; o jogo desenha em requestAnimationFrame, sujeito ao desempenho do aparelho.
